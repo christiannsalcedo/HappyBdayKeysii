@@ -1,0 +1,122 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe4e1, #fddde6);
+    text-align: center;
+    padding: 40px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: rgba(255,255,255,0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.center-img {
+    width: 250px;
+    max-width: 100%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    transition: transform 0.5s;
+}
+
+.center-img:hover {
+    transform: scale(1.05);
+}
+
+.intro-message, .birthday-message, p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.btn {
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    background: linear-gradient(135deg, #ff6b81, #ff4757);
+    border: none;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Surprise title */
+.title {
+    font-size: 2.5rem;
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+/* Gallery for multiple images */
+.surprise-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.surprise-img {
+    width: 200px;
+    max-width: 100%;
+    border-radius: 20px;
+    opacity: 0;  /* initially hidden */
+    transform: scale(0.9);
+    transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+}
+
+.surprise-img.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Hearts animation */
+.heart {
+    position: fixed;
+    color: #ff6b81;
+    font-size: 22px;
+    pointer-events: none;
+    animation: floatUp 3s linear forwards;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity:1; }
+    100% { transform: translateY(-250px) scale(1.5); opacity:0; }
+}
+
+/* Sparkles */
+.sparkle {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background: #fffacd;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: sparkleMove 3s linear forwards;
+}
+
+@keyframes sparkleMove {
+    0% { transform: translateY(0); opacity:1; }
+    100% { transform: translateY(-300px); opacity:0; }
+}

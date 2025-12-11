@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container" id="stage-container">
+
+        <!-- STAGE 1: Greeting -->
+        <div class="stage" id="stage-1">
+            <img src="images/pic8.jpg" alt="Center Image" class="center-img">
+            <p class="intro-message">Hi, Keysi! I made a little surprise for you 🎉</p>
+            <button class="btn" id="start-btn">Open Your Surprise</button>
+        </div>
+
+        <!-- STAGE 2-5: Funny intermediate messages -->
+        <div class="stage hidden" id="stage-2">
+            <img src="images/pic2.jpg" class="center-img">
+            <p>Oops! Eme lang HAHAAHAH bweloo 😜</p>
+            <button class="btn next-btn">Ediwow</button>
+        </div>
+
+        <div class="stage hidden" id="stage-3">
+            <img src="images/pic3.jpg" class="center-img">
+            <p>HAHAHAH LT pero tru! manifesting!!</p>
+            <button class="btn next-btn">Amen</button>
+        </div>
+
+        <div class="stage hidden" id="stage-4">
+            <img src="images/pic5.jpg" class="center-img">
+            <p> Overrr naman sa paandar! HAHAH</p>
+            <button class="btn next-btn">Gorabels</button>
+        </div>
+
+        <div class="stage hidden" id="stage-5">
+            <img src="images/pic1.jpg" class="center-img">
+            <p>Ready for the real surprise? 🎁</p>
+            <button class="btn next-btn" id="final-surprise-btn">HAHAH Eto na tlga teh!</button>
+        </div>
+
+        <!-- REAL SURPRISE -->
+        <div class="stage hidden" id="stage-6">
+            <h1 class="title">Happy 20th Birthday, Keysi! 🎉</h1>
+            
+            <div class="surprise-gallery">
+                <img src="images/pic5.jpg" class="surprise-img fade-in">
+                <img src="images/pic6.jpg" class="surprise-img fade-in">
+                <img src="images/pic7.jpg" class="surprise-img fade-in">
+                <img src="images/memo1.jpg" class="surprise-img fade-in">
+                <img src="images/memo2.jpg" class="surprise-img fade-in">
+                <img src="images/memo3.jpg" class="surprise-img fade-in">
+                <img src="images/memo4.jpg" class="surprise-img fade-in">
+                <img src="images/memo6.jpg" class="surprise-img fade-in">
+                <img src="images/pic9.jpg" class="surprise-img fade-in">
+            </div>
+
+            <p class="birthday-message">
+                Hi, Keysii! Masaya akong makilala ka and all throughout our friendship. 
+                I love you for being a friend who always observes, considers everyone, and makes sure nobody feels left out. 
+                You truly make people feel that they belong, and that’s such a rare and beautiful quality to have.
+                
+                Ang wish ko lang sa'yo is to always be happy and fulfilled in life. 
+                I hope you continue to chase your dreams and never lose sight of your passions.
+                Keep being the amazing person that you are, and know that you are deeply appreciated and loved by those around you.
+                Happy birthday again, Keysi! Here's to many more years of friendship and unforgettable memories together!
+            </p>
+        </div>
+
+    </div>
+
+    <div id="hearts-container"></div>
+    <div id="sparkles-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
